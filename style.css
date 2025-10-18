@@ -211,45 +211,46 @@ footer {
   padding: 15px 0;
   font-size: 0.9em;
 }
-/* Responsive adjustments for screens smaller than 700px */
-@media (max-width: 700px) {
-  /* Navbar links stack vertically */
-  nav ul {
-    flex-direction: column;
-    gap: 10px;
-    align-items: center;
+
+  /* ===== MOBILE-FRIENDLY HOVER & SPACING ===== */
+
+/* Prevent project card zoom on small screens */
+@media (max-width: 768px) {
+  .project:hover {
+    transform: none;
+    box-shadow: none;
   }
 
-  /* Hero and sections get more padding */
-  #hero, #about, #projects, #contact {
-    padding: 30px 10px;
-  }
-
-  /* Projects grid stacks vertically */
-  .projects-grid {
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-  }
-  .project {
-    width: 90%;
-    max-width: 350px;
-  }
-
-  /* Form width is 100% */
-  form {
-    width: 100%;
-    min-width: 0;
+  .project img {
+    transform: none;
   }
 }
 
-/* Extra: Make text and buttons easier to tap/read on small screens */
-@media (max-width: 400px) {
-  h1, h2, h3 {
-    font-size: 1.2em;
+/* Adjust padding for sections on mobile */
+@media (max-width: 480px) {
+  #hero,
+  #about,
+  #projects,
+  #contact {
+    padding: 40px 10px;
   }
-  button {
+
+  nav ul li a {
+    padding: 6px 12px;
+    font-size: 0.95em;
+  }
+
+  .project h3 {
     font-size: 1em;
-    padding: 10px 0;
+  }
+
+  .project p {
+    font-size: 0.9em;
+  }
+
+  #contact h2 {
+    font-size: 1.3em;
   }
 }
+
+
